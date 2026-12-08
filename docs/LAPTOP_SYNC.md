@@ -18,8 +18,7 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 | Features / numbers | `README.md` + `CHANGELOG.md` |
 | Content on a machine | That machine’s live pak (evolve it; never restack old multi-paks) |
 | Process | `AGENTS.md` — Pete first, one `_P.pak`, backups under `backup/`, smoke after install |
-| Current version | **v2.9.0** (Week **260** schema) |
-
+| Current version | **v2.9.1** (Week **260–261** schema; laptop Week 260 was v2.9.0) |
 ---
 
 ## Paths
@@ -34,12 +33,9 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 
 ---
 
-## Current documented state (v2.9.0) — what the pak must contain
+## Current documented state (v2.9.1) — what the pak must contain
 
-**Game schema:** Week **260** / Steam buildid **26861028** / `data.pak` **27 Nov 2026** / changelog **V3.0.38.160489**
-
-Laptop install is `C:\Program Files (x86)\Steam\steamapps\common\Icarus` (there is no `D:\SteamLibrary` copy on this machine).
-
+**Game schema:** Week **260–261** / Steam buildid **27051540** / `data.pak` ~**6 Dec 2026** (Hydrazine Dehumidifier + mammoth breeding schema)
 ### Must-keep QoL (do not drop on rebuild)
 
 - **Pete’s Beacon Teleport** (recipe + itemable + BP/UI assets) — if teleport fails, rollback
@@ -59,7 +55,7 @@ Laptop install is `C:\Program Files (x86)\Steam\steamapps\common\Icarus` (there 
 - Olympus/Elysium cave ores (U/Li/Ruby/Clay); Fireplace stick→**100** charcoal; Windmill queue **10**; wood→sap **×5**
 - Stasis bag FocusLock strip; water-wheel no junk
 
-### Vanilla Week 259 rows the rebuild must fold (schema catch-up)
+### Vanilla Week 259–261 rows the rebuild must fold (schema catch-up)
 
 | Row | Table | Notes |
 |-----|-------|--------|
@@ -68,18 +64,19 @@ Laptop install is `C:\Program Files (x86)\Steam\steamapps\common\Icarus` (there 
 | `Item_Armour_Stand_T4` | Itemable | Display/talent link |
 | `Advanced_Armor_Stand` | Energy (+ Resource) | AutoActivate repair path (~1 durability / 2s when powered) |
 | `Item_Roaster` / `Roaster` | Itemable / Processing / Deployable | **Replaces** `Item_Smoker_T4` / `Smoker_T4` — do not keep smoker names |
-| `Workshop_Dehumidifier` | Items / Generator / Workshop | Week 260. Leave rates vanilla |
-| `Fish_Paste_Lure` | Recipes / Alterations | Week 260 unlock. Do not ship a stale alterations table over it |
+| `Workshop_Dehumidifier` | ItemsStatic + ItemTemplate | Week **260** Hydrazine Workshop dehumidifier |
+| `Fertility_Serum_Mammoth_Arctic` (+ `_Exotic`) | Static + recipes | Week **261** mammoth breeding |
+| Mission cub-cage / tracker | Itemable + Meshable | `Item_Mission_Cub_Cage*`, `Mesh_Mission_Cub_Cage` |
+| `Mount_Accessory` / `Mission_Keypad` | Inventory / Energy | Week 261 support rows |
+| Drop | ItemsStatic + ItemTemplate | **No** `Chilled_Fish_Platter` / `Fish_Roll` |
+Also keep prior catch-up rows: `Workshop_Lantern`, `Item_Captured_Juvenile_Bear`, `Item_NPC_Rancher`, W255 turret/curry, W256 Alteration Durable **750/1500**, etc.
 
-Also keep prior catch-up rows: `Workshop_Lantern`, `Item_Captured_Juvenile_Bear`, `Item_NPC_Rancher`, `Item_Fertility_Serum_Mammoth_Arctic`, W255 turret/curry, W256 Alteration Durable **750/1500**, etc.
-
-**QoL balance was not changed in v2.9.0** — schema rebase plus a full reapply on the laptop, which was still on the 25 Sep 2026 pak. Textile / Larkwell input counts are recorded in CHANGELOG 2.9.0.
-
+**QoL balance was not changed in v2.9.1** — schema rebase only.
 ---
 
 ## After `git pull` checklist for Grok
 
-1. `git status` / `git log -5` — confirm **v2.9.0** (or newer) in CHANGELOG.
+1. `git status` / `git log -5` — confirm **v2.9.1** (or newer) in CHANGELOG.
 2. Check this PC’s Steam `buildid` + `data.pak` date vs README Week/buildid.
 3. Locate live `grok.qualityoflife_P.pak`; confirm Icarus is **not** running.
 4. Backup → `backup/qol_before_<stamp>.zip`.
@@ -108,12 +105,11 @@ UnrealPak.exe <pak> -Extract <outdir>
 
 Prefer first-30-minutes session friction. Avoid BP-locked bee breed times, combat damage buffs, or another 10× on already-10× systems.
 
-1. **Plain Glass → concrete-class toughness** (Reinforced Glass already done). Hydrazine dehumidifier shipped in Week 260 and stays vanilla.
+1. **Plain Glass → concrete-class toughness** (Reinforced Glass already done; Workshop dehumidifier is vanilla Week 260 — no extra QoL needed unless range/fuel feels bad).
 2. **Bigger logistics storage** / chest tetris relief.
 3. **Benches / storage / drills / refiners / troughs** as tough as cool buildings.
 4. **Tool / weapon wear** reduction.
-5. **Pet Companions unlock @ Carpentry only** (no mission recipes) — FeatureLevel `PenPals` / bear track is in vanilla now; don’t fight it.
-6. Processor craft speed polish (honorable mention).
+5. **Pet Companions unlock @ Carpentry only** (no mission recipes) — FeatureLevel `PenPals` / bear / mammoth breeding are vanilla now; don’t fight them.6. Processor craft speed polish (honorable mention).
 
 Do **not** chase: bee breed interval (BP_Beehive), sprinkler radius (BP-locked), restacking old multi-paks, IMM.
 

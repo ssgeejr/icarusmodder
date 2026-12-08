@@ -6,6 +6,26 @@ The playable pak is **not** stored in git (see `.gitignore`). Builds live under 
 
 ---
 
+## [2.9.1] — 2026-12-08
+
+### Loadout — Week 260–261 schema rebuild (home)
+
+- Rebased on game `data.pak` **6 Dec 2026** (Steam buildid **27051540**; Week **260** dehumidifier + Week **261** mammoth breeding / anniversary schema)
+- Fresh extract `_tools/data_extract_w261` (303 JSON) promoted to `data_extract_latest`
+- Home live was still **v2.8.0** / Week 259 → **DIRTY**; post-rebuild **CLEAN**
+- New / updated vanilla rows folded through:
+  - `Workshop_Dehumidifier` static + template (Workshop Hydrazine dehumidifier — vanilla, no extra QoL)
+  - `Fertility_Serum_Mammoth_Arctic` (+ `_Exotic` recipe) — mammoth breeding enabled
+  - Mission cub-cage / animal-tracker itemables + `Mesh_Mission_Cub_Cage`, `Mount_Accessory`, `Mission_Keypad`
+  - Dropped stale `Chilled_Fish_Platter` / `Fish_Roll` static+template rows
+- QoL overlays unchanged (Pete, BLOOM OE, bees, glass, Workshop Repair Kit, stacks/craft/gather, oil 4×, Armour_Stand_T4, etc.)
+- Keeps laptop **v2.9.0** (Week 260 / build **26861028**) in history; this home rebuild is the newer schema tip
+- LKG refreshed (`backup/qol_KNOWN_GOOD_latest.zip`); `docs/LAPTOP_SYNC.md` bumped to **v2.9.1**
+
+Game patch notes (no QoL balance change required): Workshop Hydrazine Dehumidifier; nailgun / deploy-dupe fixes; mammoth phenotypes + breeding; anniversary / UE5 announcement content in the wild.
+
+---
+
 ## [2.9.0] — 2026-11-27
 
 ### Loadout — Week 260 schema rebuild (laptop)

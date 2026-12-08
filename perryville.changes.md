@@ -1,6 +1,6 @@
 # Perryville laptop session notes
 
-> **Current sync instructions:** use **`docs/LAPTOP_SYNC.md`** (updated **2026-11-24** for **v2.8.0** / Week **259**).  
+> **Current sync instructions:** use **`docs/LAPTOP_SYNC.md`** (updated **2026-12-08** for **v2.9.1** / Week **260–261**; laptop Week 260 was **v2.9.0**).  
 > After `git pull`, tell Grok: **update to latest changes**.  
 > This file is a **historical** session log (Sep 2025 Week 248 rebuild). Do not treat the numbers below as the live loadout.
 
