@@ -18,7 +18,7 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 | Features / numbers | `README.md` + `CHANGELOG.md` |
 | Content on a machine | That machine’s live pak (evolve it; never restack old multi-paks) |
 | Process | `AGENTS.md` — Pete first, one `_P.pak`, backups under `backup/`, smoke after install |
-| Current version | **v2.9.1** (Week **260–261** schema; laptop Week 260 was v2.9.0) |
+| Current version | **v2.10.0** (Week **262** Ursa / Penned Pals schema) |
 ---
 
 ## Paths
@@ -33,9 +33,9 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 
 ---
 
-## Current documented state (v2.9.1) — what the pak must contain
+## Current documented state (v2.10.0) — what the pak must contain
 
-**Game schema:** Week **260–261** / Steam buildid **27051540** / `data.pak` ~**6 Dec 2026** (Hydrazine Dehumidifier + mammoth breeding schema)
+**Game schema:** Week **262** / Steam buildid **27305688** / `data.pak` ~**11 Dec 2026** (Ursa bear mounts + Penned Pals)
 ### Must-keep QoL (do not drop on rebuild)
 
 - **Pete’s Beacon Teleport** (recipe + itemable + BP/UI assets) — if teleport fails, rollback
@@ -71,12 +71,14 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 | Drop | ItemsStatic + ItemTemplate | **No** `Chilled_Fish_Platter` / `Fish_Roll` |
 Also keep prior catch-up rows: `Workshop_Lantern`, `Item_Captured_Juvenile_Bear`, `Item_NPC_Rancher`, W255 turret/curry, W256 Alteration Durable **750/1500**, etc.
 
-**QoL balance was not changed in v2.9.1** — schema rebase only.
+Also fold Week **262** Ursa / Penned Pals rows when rebuilding: `Captured_Juvenile_Bear`, `Birdhouse`, `Fish_Pond*`, pet bandanas/collars, `Heavy_Glass_*`, `Chain_Link_*`, faux rocks/logs, trophies, Forager/Preservation auras. Keep W259–W261 catch-up rows.
+
+**QoL balance was not changed in v2.10.0** — schema rebase only.
 ---
 
 ## After `git pull` checklist for Grok
 
-1. `git status` / `git log -5` — confirm **v2.9.1** (or newer) in CHANGELOG.
+1. `git status` / `git log -5` — confirm **v2.10.0** (or newer) in CHANGELOG.
 2. Check this PC’s Steam `buildid` + `data.pak` date vs README Week/buildid.
 3. Locate live `grok.qualityoflife_P.pak`; confirm Icarus is **not** running.
 4. Backup → `backup/qol_before_<stamp>.zip`.

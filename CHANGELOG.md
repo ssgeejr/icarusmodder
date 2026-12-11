@@ -6,6 +6,21 @@ The playable pak is **not** stored in git (see `.gitignore`). Builds live under 
 
 ---
 
+## [2.10.0] — 2026-12-11
+
+### Loadout — Week 262 Ursa / Penned Pals schema rebuild
+
+- Rebased on game `data.pak` **11 Dec 2026** (Week **262** / Steam buildid **27305688** / Ursa + Penned Pals)
+- Fresh extract `_tools/data_extract_w262` (303 JSON) promoted to `data_extract_latest`
+- Live was **DIRTY** (90+ recipes, 120+ itemables/statics for pets, décor, heavy glass, chain link, bear cub); post-rebuild **CLEAN**
+- Notable vanilla rows folded: `Captured_Juvenile_Bear`, birdhouse / fish ponds / trophies / pet bandanas & collars, `Heavy_Glass_*`, `Chain_Link_*`, faux rocks/logs, Forager/Preservation auras
+- QoL overlays unchanged (Pete, BLOOM OE, bees, glass, oil 4×, Armour_Stand_T4, dehumidifier, mammoth serum, etc.)
+- LKG refreshed; `docs/LAPTOP_SYNC.md` → **v2.10.0**
+
+Game: rideable bears / Wildlife Trader Mills; Penned Pals pack (rabbits, tortoises, foxes, lizards); double XP still running in vanilla.
+
+---
+
 ## [2.9.1] — 2026-12-08
 
 ### Loadout — Week 260–261 schema rebuild (home)
