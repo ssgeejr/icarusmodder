@@ -1,6 +1,6 @@
 # Perryville laptop session notes
 
-> **Current sync instructions:** use **`docs/LAPTOP_SYNC.md`** (updated **2026-12-11** for **v2.10.0** / Week **262** Ursa).  
+> **Current sync instructions:** use **`docs/LAPTOP_SYNC.md`** (updated **2026-12-13** for **v2.11.0** / Vaccine III + Week **262**).  
 > After `git pull`, tell Grok: **update to latest changes**.  
 > This file is a **historical** session log (Sep 2025 Week 248 rebuild). Do not treat the numbers below as the live loadout.
 

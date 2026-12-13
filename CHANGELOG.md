@@ -6,6 +6,21 @@ The playable pak is **not** stored in git (see `.gitignore`). Builds live under 
 
 ---
 
+## [2.11.0] — 2026-12-13
+
+### Loadout — Chemistry Bench Vaccine III crafts
+
+- New **Chemistry Bench** recipes (hard, themed off Medicine Bench pills → tonics):
+  - `Grok_Antibiotic_Vaccine_III` → Antibiotic Vaccine III (`Meta_Antibiotic_Vaccine_Charlie`)
+  - `Grok_Antipoison_Vaccine_III` → Anti-poison Vaccine III
+  - `Grok_Antiparasitic_Vaccine_III` → Anti-parasitic Vaccine III
+  - `Grok_Blood_Thinning_Vaccine_III` → Blood Thinning Vaccine III
+- Each: **5 pills + 3 tonics + theme mats** + shared lab stack (**8 Composites, 4 Carbon Fiber, 6 Glass, 4 Platinum Ingot, 2 Volatile Substance**), **100 kJ**
+- Script note: `scripts/recipe_grok_vaccine_iii.json`
+- Schema still Week **262** / buildid **27305688**; LKG refreshed
+
+---
+
 ## [2.10.0] — 2026-12-11
 
 ### Loadout — Week 262 Ursa / Penned Pals schema rebuild

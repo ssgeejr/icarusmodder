@@ -1,0 +1,58 @@
+{
+  "note": "Chemistry Bench Vaccine III (Charlie) crafts — hard, themed off Medicine Bench pills. Applied by _tools/qol_rebuild/rebuild.py",
+  "shared_lab": {
+    "Composites": 8,
+    "Carbon_Fiber": 4,
+    "Glass": 6,
+    "Platinum_Ingot": 4,
+    "Volatile_Substance": 2
+  },
+  "RequiredMillijoules": 100000,
+  "RecipeSets": ["Chemistry_Bench"],
+  "recipes": [
+    {
+      "Name": "Grok_Antibiotic_Vaccine_III",
+      "Display": "Antibiotic Vaccine III (Bacterial)",
+      "Output": "Meta_Antibiotic_Vaccine_Charlie",
+      "ThemeInputs": {
+        "Antibiotic_Pill": 5,
+        "Antibiotic_Tonic": 3,
+        "Epoxy": 10,
+        "Yeast": 5
+      }
+    },
+    {
+      "Name": "Grok_Antipoison_Vaccine_III",
+      "Display": "Anti-poison Vaccine III",
+      "Output": "Meta_Antipoison_Vaccine_Charlie",
+      "ThemeInputs": {
+        "Antipoison_Pill": 5,
+        "AntiPoison_Tonic": 3,
+        "Poison_Paste": 5,
+        "Sulfur": 8
+      }
+    },
+    {
+      "Name": "Grok_Antiparasitic_Vaccine_III",
+      "Display": "Anti-parasitic Vaccine III",
+      "Output": "Meta_Antiparasitic_Vaccine_Charlie",
+      "ThemeInputs": {
+        "Anitparasitic_Pill": 5,
+        "Antiparasitic_Tonic": 3,
+        "Organic_Resin": 10,
+        "Honey": 5
+      }
+    },
+    {
+      "Name": "Grok_Blood_Thinning_Vaccine_III",
+      "Display": "Blood Thinning Vaccine III",
+      "Output": "Meta_Blood_Thinning_Vaccine_Charlie",
+      "ThemeInputs": {
+        "Blood_Thinning_Pill": 5,
+        "Blood_Thinning_Tonic": 3,
+        "Tree_Sap": 10,
+        "Lily": 5
+      }
+    }
+  ]
+}

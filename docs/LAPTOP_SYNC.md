@@ -18,7 +18,7 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 | Features / numbers | `README.md` + `CHANGELOG.md` |
 | Content on a machine | That machine’s live pak (evolve it; never restack old multi-paks) |
 | Process | `AGENTS.md` — Pete first, one `_P.pak`, backups under `backup/`, smoke after install |
-| Current version | **v2.10.0** (Week **262** Ursa / Penned Pals schema) |
+| Current version | **v2.11.0** (Week **262** + Chemistry Vaccine III crafts) |
 ---
 
 ## Paths
@@ -33,9 +33,9 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 
 ---
 
-## Current documented state (v2.10.0) — what the pak must contain
+## Current documented state (v2.11.0) — what the pak must contain
 
-**Game schema:** Week **262** / Steam buildid **27305688** / `data.pak` ~**11 Dec 2026** (Ursa bear mounts + Penned Pals)
+**Game schema:** Week **262** / Steam buildid **27305688** / `data.pak` ~**11 Dec 2026** (Ursa bear mounts + Penned Pals) + **Vaccine III @ Chemistry**
 ### Must-keep QoL (do not drop on rebuild)
 
 - **Pete’s Beacon Teleport** (recipe + itemable + BP/UI assets) — if teleport fails, rollback
@@ -50,6 +50,7 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 - XP **×2.5**; farm growth **÷6**; Ice Box spoil **-2500**; Fridge **-5000**; Deep Freeze **50** slots
 - Cool buildings **400k** HP + BuildingTier **8**; Reinforced Glass = Concrete (**4000** / tier **8**)
 - Décor DLC **163** recipes @ Carpentry only; Gustav / textiles / Larkwell O2 / Workshop Repair Kit Grok crafts
+- **Vaccine III** @ Chemistry Bench (`Grok_*_Vaccine_III` → Meta `*_Charlie`); see `scripts/recipe_grok_vaccine_iii.json`
 - Week 260 vanilla rows kept and **not** buffed: Workshop Hydrazine Dehumidifier, Fish Paste Lure. Heavy Glass and Chain Link stability stay vanilla
 - Scanner BP **10×** range (`assets/scanner_range/`); Adv Deep Ore Scanner craft
 - Olympus/Elysium cave ores (U/Li/Ruby/Clay); Fireplace stick→**100** charcoal; Windmill queue **10**; wood→sap **×5**
@@ -78,7 +79,7 @@ Also fold Week **262** Ursa / Penned Pals rows when rebuilding: `Captured_Juveni
 
 ## After `git pull` checklist for Grok
 
-1. `git status` / `git log -5` — confirm **v2.10.0** (or newer) in CHANGELOG.
+1. `git status` / `git log -5` — confirm **v2.11.0** (or newer) in CHANGELOG.
 2. Check this PC’s Steam `buildid` + `data.pak` date vs README Week/buildid.
 3. Locate live `grok.qualityoflife_P.pak`; confirm Icarus is **not** running.
 4. Backup → `backup/qol_before_<stamp>.zip`.
