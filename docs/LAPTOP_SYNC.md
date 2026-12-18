@@ -18,7 +18,7 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 | Features / numbers | `README.md` + `CHANGELOG.md` |
 | Content on a machine | That machine’s live pak (evolve it; never restack old multi-paks) |
 | Process | `AGENTS.md` — Pete first, one `_P.pak`, backups under `backup/`, smoke after install |
-| Current version | **v2.11.0** (Week **262** + Chemistry Vaccine III crafts) |
+| Current version | **v2.12.0** (Week **263** Deepground armor + Vaccine III) |
 ---
 
 ## Paths
@@ -33,9 +33,9 @@ That means: read this file + `README.md` + `CHANGELOG.md` + `AGENTS.md`, match t
 
 ---
 
-## Current documented state (v2.11.0) — what the pak must contain
+## Current documented state (v2.12.0) — what the pak must contain
 
-**Game schema:** Week **262** / Steam buildid **27305688** / `data.pak` ~**11 Dec 2026** (Ursa bear mounts + Penned Pals) + **Vaccine III @ Chemistry**
+**Game schema:** Week **263** / Steam buildid **27435392** / `data.pak` ~**18 Dec 2026** (Deepground Workshop armor) + Week 262 Ursa + **Vaccine III @ Chemistry**
 ### Must-keep QoL (do not drop on rebuild)
 
 - **Pete’s Beacon Teleport** (recipe + itemable + BP/UI assets) — if teleport fails, rollback
@@ -79,7 +79,7 @@ Also fold Week **262** Ursa / Penned Pals rows when rebuilding: `Captured_Juveni
 
 ## After `git pull` checklist for Grok
 
-1. `git status` / `git log -5` — confirm **v2.11.0** (or newer) in CHANGELOG.
+1. `git status` / `git log -5` — confirm **v2.12.0** (or newer) in CHANGELOG.
 2. Check this PC’s Steam `buildid` + `data.pak` date vs README Week/buildid.
 3. Locate live `grok.qualityoflife_P.pak`; confirm Icarus is **not** running.
 4. Backup → `backup/qol_before_<stamp>.zip`.

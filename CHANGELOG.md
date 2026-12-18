@@ -6,6 +6,20 @@ The playable pak is **not** stored in git (see `.gitignore`). Builds live under 
 
 ---
 
+## [2.12.0] — 2026-12-18
+
+### Loadout — Week 263 schema rebuild (Deepground Workshop Armor)
+
+- Rebased on game `data.pak` **18 Dec 2026** (Week **263** / Steam buildid **27435392** / v3.1.1 Workshop Armor)
+- Fresh extract `_tools/data_extract_w263` → `data_extract_latest`
+- Live was **DIRTY** (missing `Larkwell_Armor_White_*` Deepground set static/template); post-rebuild **CLEAN**
+- Vaccine III Chemistry crafts retained; QoL overlays unchanged
+- LKG refreshed; `docs/LAPTOP_SYNC.md` → **v2.12.0**
+
+Game: Deepground (ex-Larkwell White) cave Workshop armor — Cave Sickness immunity, weaker Underground debuff, less fall damage; Workshop armor unlock order relaxed; Fortified Glass counts for greenhouse; wolf collar weight capacity; Mills code shown as number; T4 armor stand repair fixes. Next week: Skulk variants/breeding.
+
+---
+
 ## [2.11.0] — 2026-12-13
 
 ### Loadout — Chemistry Bench Vaccine III crafts
