@@ -6,6 +6,20 @@ The playable pak is **not** stored in git (see `.gitignore`). Builds live under 
 
 ---
 
+## [2.13.0] — 2026-12-25
+
+### Loadout — Week 264 schema rebuild (Skulk / Orka breeding)
+
+- Rebased on game `data.pak` **25 Dec 2026** (Week **264** / Steam buildid **27490282** / Skulk husbandry)
+- Fresh extract `_tools/data_extract_w264` → `data_extract_latest`
+- Live was **DIRTY** (missing `Fertility_Serum_Orka` / `_Exotic` recipes + `AnimalCarcass_Orka_Juvenile`); post-rebuild **CLEAN**
+- Vaccine III + prior QoL overlays retained; no balance changes
+- LKG refreshed; `docs/LAPTOP_SYNC.md` → **v2.13.0**
+
+Game: breedable Skulks (data name **Orka**) + fertility serum + phenotypes/bloodlines.
+
+---
+
 ## [2.12.0] — 2026-12-18
 
 ### Loadout — Week 263 schema rebuild (Deepground Workshop Armor)
